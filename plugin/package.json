@@ -6,7 +6,7 @@
   "license": "MIT",
   "private": true,
   "engines": {
-    "node": ">=20.11"
+    "node": ">=22"
   },
   "bin": {
     "prinny-channel": "./bin/prinny-channel.mjs"
@@ -16,11 +16,11 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "@prinny/bot": "github:coffeegrind123/prinny-bot#48ee78ab6745b797c989e7063552ac89d81a5fe4",
+    "@prinny/bot": "github:coffeegrind123/prinny-bot#54e8004baf4b0eb7ab93da92246d8ebdd6051551",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.20.1",
-    "typescript": "^6.0.3"
+    "@types/node": "^22.20.8",
+    "typescript": "~6.0.3"
   }
 }
