@@ -1,6 +1,6 @@
 {
   "name": "claude-channel-prinny",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Matrix channel for Claude Code \u2014 the MCP server payload",
   "type": "module",
   "license": "MIT",
